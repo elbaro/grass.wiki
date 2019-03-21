@@ -1,5 +1,3 @@
-## API
-
 ### Broker <- CLI (IP, UDS)
 - start
 - stop
