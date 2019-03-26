@@ -5,16 +5,21 @@
 - start/stop a local broker or worker
 
 ## Broker
-- local uds,http communication with CLI (start/stop)
 - remote ip,tarpc communication with worker (job scheduling)
+    - assign jobs on requests
 
 ## Worker
-- local uds,http communication with CLI (start/stop)
+- receive forwarded msgs from daemon
+    - add/remove queue
+    - add/remove broker
+
 - remote ip,tarpc communication with broker
+    - fetch jobs
 
 # Organization
 
 ## Daemon
-- run a broker
-- run a worker
-- run a broker and worker (local default)
+- local uds communication with CLI
+- start/stop broker
+- start/stop worker
+- forward msgs to broker/worker
