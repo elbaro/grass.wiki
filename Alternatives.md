@@ -2,5 +2,4 @@
 - Distributed solutions like [Apache Airflow](), Slurm, or running each job in a container is strong but complex.
 - Light-weight distributed queues like celery may set max memory per worker, but are not aware of GPUs - at least you need to write a script to fetch the work from celery and spawn 4 processes for 4 gpus, each with CUDA_VISIBLE_DEVICES=index.
 - FGLab is good, aware of CPU and GPU, able to generate a batch of hyperparameter configurations, but debugging is hard (if your python script has a syntax error, the job does not appeaer in the list). Manually managing project json files is cumbersome, not good for. fast iterations
-- sacred is python-only.
--
+- sacred is python-only, limited frontend (omniboard, a third-party lib)
